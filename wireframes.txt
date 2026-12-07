@@ -1,0 +1,14 @@
+DESKTOP (1280)                 MOBILE (375)
++-------------------------+    +---------------+
+| AY          KZ RU EN    |    | AY   KZ RU EN |
+| Home Education ...      |    | wrapped nav   |
++-------------------------+    +---------------+
+| Name / intro | artwork  |    | Name / intro  |
+| project CTA  |          |    | project CTA   |
++-------------------------+    | artwork       |
+| Education  | Learning   |    | Education     |
+| Interests  | Project    |    | Learning      |
+| Future     | Contact    |    | Interests ... |
++-------------------------+    | Footer        |
+| Footer         Top      |    +---------------+
++-------------------------+

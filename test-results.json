@@ -1,0 +1,87 @@
+[
+  [
+    "T01",
+    "All seven navigation targets (static)",
+    "PASS"
+  ],
+  [
+    "T02",
+    "en metadata and sections (static)",
+    "PASS"
+  ],
+  [
+    "T03",
+    "ru metadata and sections (static)",
+    "PASS"
+  ],
+  [
+    "T04",
+    "kk metadata and sections (static)",
+    "PASS"
+  ],
+  [
+    "T05",
+    "All nine language link targets exist (static)",
+    "PASS"
+  ],
+  [
+    "T06",
+    "No overflow at 1280px in all languages (DOM)",
+    "PASS"
+  ],
+  [
+    "T07",
+    "No overflow at 375px in all languages (DOM)",
+    "PASS"
+  ],
+  [
+    "T08",
+    "No overflow at 320px in all languages (DOM)",
+    "PASS"
+  ],
+  [
+    "T09",
+    "Project details expand/collapse (DOM)",
+    "PASS"
+  ],
+  [
+    "T10",
+    "Keyboard focus reaches skip link (DOM)",
+    "PASS"
+  ],
+  [
+    "T11",
+    "Script initializes language anchor (DOM)",
+    "PASS"
+  ],
+  [
+    "T12",
+    "JavaScript syntax (Node)",
+    "PASS"
+  ],
+  [
+    "T13",
+    "No forms/storage; external link target (static)",
+    "PASS"
+  ],
+  [
+    "T14",
+    "No JavaScript runtime errors in injected DOM",
+    "PASS"
+  ],
+  [
+    "T15",
+    "Kazakh and Cyrillic characters (static)",
+    "PASS"
+  ],
+  [
+    "T16",
+    "All referenced local asset files exist (static)",
+    "PASS"
+  ],
+  [
+    "T17",
+    "Updated courses and career goal in all three languages (static)",
+    "PASS"
+  ]
+]

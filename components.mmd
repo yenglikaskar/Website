@@ -1,0 +1,8 @@
+flowchart TD
+ B[Browser] --> H[Three static HTML pages]
+ H --> CSS[Shared style.css]
+ H --> JS[Shared app.js]
+ H --> SVG[Original mark.svg]
+ JS --> A[Known section anchors]
+ I[Translation inventory content.json] -. manual sync .-> H
+ F[InfinityFree htdocs] --> H
