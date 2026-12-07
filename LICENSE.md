@@ -1,0 +1,1 @@
+Code and original geometric artwork: provided for Askar Yenglik's academic project; no third-party code, icons or photographs included. No license is claimed for external sites or university branding; the site uses only a text link to KBTU. System fonts are supplied by the visitor's operating system. Student should confirm a license before public redistribution of source.

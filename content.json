@@ -1,0 +1,167 @@
+{
+  "en": {
+    "lang": "en",
+    "skip": "Skip to content",
+    "tag": "PERSONAL PORTFOLIO / 2026",
+    "hero": "Learning by building.",
+    "intro": "Hi! I am Askar Yenglik, a KBTU student. This is my personal portfolio, where I share what I study, my project and my plans for the future.",
+    "cta": "Explore my work",
+    "nav": [
+      "Home",
+      "Education",
+      "Learning",
+      "Interests",
+      "Projects",
+      "Future",
+      "Contact"
+    ],
+    "cards": [
+      [
+        "Education",
+        "Kazakh-British Technical University (KBTU)",
+        "I study at Kazakh-British Technical University (KBTU)."
+      ],
+      [
+        "Selected courses",
+        "My university subjects",
+        "Prometheus, Calculus, Differential Equations, English and Kazakh. These subjects help me develop mathematical thinking and communication skills."
+      ],
+      [
+        "Interests",
+        "Business and technology",
+        "I am interested in business analysis and how technology can help solve business problems."
+      ],
+      [
+        "Featured project",
+        "A website in three languages",
+        "A static personal website with responsive design, keyboard-friendly navigation and separate language versions. The website itself is the project demonstration."
+      ],
+      [
+        "Future plans",
+        "Business analyst",
+        "I want to become a business analyst. My next goals are to learn how to collect requirements, analyze business processes and work with data."
+      ],
+      [
+        "Contact & privacy",
+        "Academic context",
+        "For university information, visit the official KBTU website. I keep my personal contact details private. This website does not collect visitor data."
+      ]
+    ],
+    "link": "KBTU official website",
+    "foot": "Designed as a Software Engineering TSIS project. No analytics or personal-data collection.",
+    "top": "Back to top",
+    "label": "Language selection",
+    "project": "View project details",
+    "details": "This project uses semantic HTML, shared CSS, and small JavaScript for keeping the current section when switching language. It works without a backend."
+  },
+  "ru": {
+    "lang": "ru",
+    "skip": "Перейти к содержанию",
+    "tag": "ЛИЧНОЕ ПОРТФОЛИО / 2026",
+    "hero": "Учиться, создавая.",
+    "intro": "Привет! Меня зовут Askar Yenglik, я студентка КБТУ. Здесь я рассказываю об учёбе, своём проекте и планах на будущее.",
+    "cta": "Посмотреть проект",
+    "nav": [
+      "Главная",
+      "Образование",
+      "Обучение",
+      "Интересы",
+      "Проекты",
+      "Будущее",
+      "Контакты"
+    ],
+    "cards": [
+      [
+        "Образование",
+        "Казахстанско-Британский технический университет (КБТУ)",
+        "Я учусь в Казахстанско-Британском техническом университете (КБТУ)."
+      ],
+      [
+        "Изученные предметы",
+        "Мои университетские дисциплины",
+        "Prometheus, математический анализ (Calculus), дифференциальные уравнения, английский и казахский языки. Эти предметы помогают мне развивать математическое мышление и навыки общения."
+      ],
+      [
+        "Интересы",
+        "Бизнес и технологии",
+        "Меня интересует бизнес-анализ и то, как технологии помогают решать бизнес-задачи."
+      ],
+      [
+        "Главный проект",
+        "Сайт на трёх языках",
+        "Статический личный сайт с адаптивным дизайном, навигацией с клавиатуры и отдельными языковыми версиями. Сам сайт служит демонстрацией проекта."
+      ],
+      [
+        "Планы на будущее",
+        "Бизнес-аналитик",
+        "Я хочу стать бизнес-аналитиком. Планирую научиться собирать требования, анализировать бизнес-процессы и работать с данными."
+      ],
+      [
+        "Контакты и приватность",
+        "Учебный контекст",
+        "Информацию об университете можно найти на официальном сайте КБТУ. Личные контакты я не публикую. Сайт не собирает данные посетителей."
+      ]
+    ],
+    "link": "Официальный сайт КБТУ",
+    "foot": "Проект TSIS по программной инженерии. Без аналитики и сбора персональных данных.",
+    "top": "Наверх",
+    "label": "Выбор языка",
+    "project": "Подробнее о проекте",
+    "details": "Проект использует семантический HTML, общие стили CSS и небольшой JavaScript для сохранения текущего раздела при смене языка. Серверная логика не требуется."
+  },
+  "kk": {
+    "lang": "kk",
+    "skip": "Мазмұнға өту",
+    "tag": "ЖЕКЕ ПОРТФОЛИО / 2026",
+    "hero": "Жасау арқылы үйрену.",
+    "intro": "Сәлем! Менің атым Askar Yenglik. Мен ҚБТУ студентімін. Бұл портфолиода оқуым, жобам және болашақ жоспарларым туралы бөлісемін.",
+    "cta": "Жобаны көру",
+    "nav": [
+      "Басты бет",
+      "Білім",
+      "Оқу",
+      "Қызығушылық",
+      "Жобалар",
+      "Болашақ",
+      "Байланыс"
+    ],
+    "cards": [
+      [
+        "Білім",
+        "Қазақстан-Британ техникалық университеті (ҚБТУ)",
+        "Мен Қазақстан-Британ техникалық университетінде (ҚБТУ) оқимын."
+      ],
+      [
+        "Өткен пәндер",
+        "Университеттегі пәндерім",
+        "Prometheus, математикалық талдау (Calculus), дифференциалдық теңдеулер, ағылшын және қазақ тілдері. Бұл пәндер математикалық ойлау мен қарым-қатынас дағдыларын дамытуға көмектеседі."
+      ],
+      [
+        "Қызығушылықтар",
+        "Бизнес және технология",
+        "Мені бизнес-талдау және технология арқылы бизнес мәселелерін шешу қызықтырады."
+      ],
+      [
+        "Басты жоба",
+        "Үш тілдегі сайт",
+        "Бейімделгіш дизайны, пернетақта арқылы басқарылатын навигациясы және жеке тілдік нұсқалары бар статикалық сайт. Сайттың өзі жобаны көрсетеді."
+      ],
+      [
+        "Болашақ жоспарлар",
+        "Бизнес-талдаушы",
+        "Мен бизнес-талдаушы болғым келеді. Талаптарды жинауды, бизнес-процестерді талдауды және деректермен жұмыс істеуді үйренгім келеді."
+      ],
+      [
+        "Байланыс және құпиялылық",
+        "Оқу контексі",
+        "Университет туралы ақпаратты ҚБТУ-дың ресми сайтынан табуға болады. Жеке байланыс деректерімді жарияламаймын. Сайт келушілердің деректерін жинамайды."
+      ]
+    ],
+    "link": "ҚБТУ ресми сайты",
+    "foot": "Бағдарламалық инженерия бойынша TSIS жобасы. Аналитика және жеке деректерді жинау жоқ.",
+    "top": "Жоғарыға",
+    "label": "Тіл таңдау",
+    "project": "Жоба туралы толығырақ",
+    "details": "Жобада семантикалық HTML, ортақ CSS және тілді ауыстырғанда ағымдағы бөлімді сақтайтын шағын JavaScript қолданылады. Серверлік логика қажет емес."
+  }
+}
